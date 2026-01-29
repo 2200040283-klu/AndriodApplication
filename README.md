@@ -39,10 +39,12 @@ Logged events:
 - Logout event
 
 
-## 4. AI (GPT) Usage Disclosure
-GPT was used for:
-- Clarifying Jetpack Compose concepts
-- Understanding MVVM and state management patterns
-- Discussing OTP edge cases and flow design
+## 4. AI (Gemini) Usage Disclosure
+Gemini was used for:
+- Understanding Jetpack Compose concepts
+- Clarifying MVVM architecture and state management
+- Discussing OTP flow, expiry handling, and edge cases
 
-All application logic, UI structure, and state handling were implemented manually with full understanding.
+All core logic, UI implementation, data structures, and session handling were written manually with full understanding.  
+AI assistance was used only as a learning and reference tool, not for direct copy-paste solutions.
+
